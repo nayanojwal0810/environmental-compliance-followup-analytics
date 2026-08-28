@@ -1,0 +1,3 @@
+source_name,source_file,ingestion_timestamp,row_count,file_size_bytes,sha256,notes
+EPA ECHO CAA Pipeline,data/raw/echo/PIPELINE_CAA_00_COMPLETE.csv,2026-08-28T06:06:25.894397+00:00,66728,19927094,397d59683d874bbf164a89b4d10108950dac52bde07cc85a4559059f1f020129,Source CSV preserved unchanged
+EPA ECHO CAA Pipeline,data/raw/echo/PIPELINE_CAA_00_COMPLETE.csv,2026-08-28T06:08:44.944480+00:00,66728,19927094,397d59683d874bbf164a89b4d10108950dac52bde07cc85a4559059f1f020129,Source CSV preserved unchanged; identifiers standardized as text

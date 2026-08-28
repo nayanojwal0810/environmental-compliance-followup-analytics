@@ -1,0 +1,2 @@
+total_rows,total_columns,unique_facilities,pipeline_flag_y,pipeline_flag_n,official_flag_y,official_flag_n,evaluation_flag_y,evaluation_flag_n,violation_flag_y,enforcement_flag_y,real_violation_id_rows,generated_violation_id_rows,missing_evaluation_date,missing_violation_date,missing_enforcement_date,missing_penalty,duplicate_full_rows,unique_violation_ids,unique_enforcement_ids
+66728,35,19655,58286,8442,5574,61154,31418,35310,66728,45846,59414,7314,35310,7314,22069,49538,0,52291,40731
