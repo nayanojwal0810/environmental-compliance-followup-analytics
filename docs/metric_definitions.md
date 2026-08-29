@@ -79,14 +79,22 @@ Percentage of dated source-enforcement events followed by a later real violation
 
 ## Priority Framework
 
-The facility follow-up profile uses four evidence dimensions:
+The priority framework uses three core signals:
 
 1. Long-term persistence
 2. Post-enforcement recurrence
-3. Recurrence intensity
-4. Recency
+3. Recent violation activity within one year of the analysis as-of date
 
-These signals support analytical prioritization only. They are not an official EPA risk score and do not establish causal enforcement effectiveness.
+The four priority tiers are:
+
+- `PRIORITY_1`: all three core signals are present
+- `PRIORITY_2`: two core signals are present
+- `PRIORITY_3`: one core signal is present
+- `PRIORITY_4`: no core signals are present
+
+Recurrence intensity, program breadth, dominant program, violation recency bands, and P90 benchmark indicators are retained as supporting analytical context rather than direct components of the priority formula.
+
+The framework is a historical follow-up prioritization method. It is not an official EPA risk score, predictive probability of future violations, or causal measure of enforcement effectiveness.
 
 ## Data Rules
 
